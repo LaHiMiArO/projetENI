@@ -1,0 +1,248 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family: "Dongle-light";
+    src: url("Dongle/Dongle-light.ttf");
+}
+@font-face{
+    font-family: "Dongle-regular";
+    src: url("Dongle/Dongle-regular.ttf");
+}
+@font-face{
+    font-family: "Dongle-bold";
+    src: url("Dongle/Dongle-bold.ttf");
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0, 0.1);
+    align-items: center;
+}
+.logo{
+font-family: Arial, sans-serif;
+    font-size: 23px;
+    font-weight: bold;
+}
+span{
+    color: orangered;
+}
+.nav-menu ul {
+    display: flex;
+}
+.nav-menu li {
+    list-style: none;
+    margin-right: 20px;
+}
+.nav-menu :last-child {
+    margin-right: 0;
+}
+.nav-menu a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+    font-size: 1.6rem;
+    font-family: "Dongle-bold";
+    transition: all ease 0.3s;
+}
+.nav-menu a:hover{
+    color: #ff7F50;
+}
+.hero{
+    position: relative;
+    height: 600px;
+    overflow: hidden;
+}
+.hero-image img{
+    position: absolute;
+    top: 0;
+    width:100% ;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    left: 0;
+}
+.hero-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    color: #fff;
+}
+.hero-content h1{
+    font-size: 2rem;
+    font-family: "Dongle-bold";
+    animation: setLeftToRight 6s linear infinite;
+    display: inline-block;
+}
+.hero-content p{
+    font-family: "Dongle-bold";
+    font-size: 1.6rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.hero-button{
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    background-color: #ff7F50;
+    padding: 12px 30px;
+    border-radius: 50px;
+    transition: all ease 0.3S;
+}
+.hero-button:hover{
+    background: #333;
+}
+.destination{
+    font-size: 2.4rem;
+    margin-bottom: 80px;
+    font-family: "Dongle-bold";
+    margin-left: 40px 80px;
+    font-weight: bold;
+    text-align: center;
+
+}
+.destination h2{
+    margin-bottom: 40px;
+    font-size: 1.7rem;
+}
+.destination-grid{
+    display: grid;
+    grid-gap: 40px;
+    grid-template-columns: repeat(3 ,1fr);
+}
+.destination-item img{
+    width: 100%;
+    object-fit: cover;
+    height: 400px;
+}
+.destination-item {
+    text-align: left;
+}
+.destination-item h3 {
+    font-size: 2rem;
+}
+.destination-item p {
+    font-size: 1rem;
+    line-height: 1;
+    color: #999;
+    font-family: "Dongle-bold";
+}
+.about {
+    text-align: center;
+    padding: 100px;
+}
+.about h3{
+    font-size: 3rem;
+}
+.about p{
+    font-size: 1rem;
+    font-size: "Dongle-regular";
+    margin-bottom: 80px;
+    line-height: 1;
+}
+.team-members{
+    display: flex;
+    margin-left: 200px;
+    flex-wrap: wrap;
+}
+.team-member img{
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    margin: 20px;
+}
+.team-member h4{
+    font-size: 1rem;
+    font-weight: bold;
+}
+.contact{
+    padding: 80px;
+    background-color: #f7f7f7;
+    text-align: center;
+}
+.contact h3{
+    font-size: 3rem;
+}
+.contact p{
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+.contact-info ul {
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+    display: flex;
+}
+.contact-info li{
+    margin: 0 20px ;
+    font-size: 1rem;
+}
+.contact-info li a{
+    color: black;
+    text-decoration: none;
+}
+.contact-info{
+    font-size: 24px;
+    margin-right: 10px;
+}
+.form{
+    width: 100%;
+}
+input , textarea{
+    width: 70%;
+    padding: 15px ;
+    box-shadow: 0 0 5% rgba(0,0,0, 0.1);
+    margin: 20px 0;
+    border-radius: 5px;
+    font-size: 1.rem;
+}
+textarea{
+    height: 200px;
+}
+.form button{
+      display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    background-color: #ff7F50;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-size: 1.6rem;
+    border: none;
+    padding: 12px 30px;
+    transition: all ease 0.3S;
+}
+.form button:hover{
+    background-color: #333;
+}
+footer{
+    background-color: #333;
+    justify-content: space-between;
+    color: #fff;
+    display: flex;
+    padding: 20px;
+    align-items: center;
+}
+.social-icons a{
+    font-size: 24px;
+    color: #fff;
+    margin-right: 20px;
+}
+footer p{
+    font-size: 1.1rem;
+}
+
+@keyframes setLeftToRight {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
